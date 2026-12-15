@@ -1,0 +1,16 @@
+{
+	"name": "githubtesting",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "931cde14-55d0-4765-8cc6-1fac6868e8af",
+		"tenantId": "0b7c0e27-a072-47b6-a0cb-388d77e4d08b"
+	}
+}
